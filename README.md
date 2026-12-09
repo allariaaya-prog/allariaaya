@@ -1,5 +1,22 @@
-# 💫 About Me:
-🔭 I’m currently working on<br>Building academic and personal software projects using C++, frontend, and UI/UX design.<br><br>🤝 I’m looking to collaborate on<br>Open-source projects, student projects, and beginner-friendly software development teams.<br><br>🌱 I’m currently learning<br>Frontend Development, UI/UX Design, and Software Engineering.<br><br>💬 Ask me about<br>C++, OOP, CS50 projects, GitHub, and university IT studies.<br><br>⚡ Fun fact<br>I combine Arabic calligraphy, design, and technology in my learning journey.
+## Hi, I'm Aya
+
+Computer Information Systems student at Al al-Bayt University, interested in software development, technology, and building solutions through code and thoughtful design.
+
+## About Me
+
+My interests span multiple areas of software development, from programming fundamentals and web technologies to software design and system development.
+
+Software Development: Experience with C++, Python, Java, and JavaScript, with an interest in object-oriented programming, problem-solving, and software engineering principles.
+
+Web Development: Background in building web applications and interfaces using HTML, CSS, JavaScript, and related technologies.
+
+Academic Interests: Data Structures, Systems Analysis & Design, Software Design, and Information Systems.
+
+Projects: Building academic and personal projects that combine programming, system analysis, documentation, and practical implementation.
+
+Design: Interest in UI/UX, interface design, and the relationship between usability and software functionality.
+
+I value continuous development, hands-on experience, and understanding the principles behind the software I build.
 
 
 ## 🌐 Socials:
